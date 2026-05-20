@@ -1,0 +1,46 @@
+id: minimum.work.quality
+version: v1
+name: Minimum Work Quality Standard
+
+thresholds:
+  overall: 0.85
+  completeness: 0.90
+  correctness: 0.85
+  traceability: 0.85
+  risk_disclosure: 0.80
+  evidence: 1.00
+
+required_sections:
+  - task_objective
+  - expected_output
+  - context_used
+  - environment_assumptions
+  - knowledge_references
+  - skills_required
+  - tools_required
+  - result_or_partial_result
+  - known_risks
+  - open_issues
+  - trace_refs
+  - evidence_refs
+
+cloud_infrastructure_required_sections:
+  - target_host_or_cluster
+  - runtime_profile
+  - rollback_or_recovery_path
+  - security_impact
+  - approval_requirement
+  - required_secrets
+  - health_check_expectations
+  - deployment_status_evidence
+
+rejection_conditions:
+  - missing_expected_output
+  - missing_environment
+  - missing_context
+  - missing_knowledge
+  - missing_required_tools
+  - missing_required_skills
+  - unresolved_high_risk_issue
+  - no_traceability
+  - no_evidence_for_claims
